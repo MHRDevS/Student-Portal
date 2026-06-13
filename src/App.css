@@ -1,38 +1,132 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, sans-serif;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.main {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+.logo img {
+  width: 160px;
+  height: auto;
+  display: block;
+}
+.heading p {
+  font-size: 24px;
+  color: #333;
+  margin: 30px 30px;
+}
+
+form {
+  padding: 22px 22px 26px;
+  width: 430px;
+  height: 440px;
+  transform: translateY(20px);
+  background-color: #fff;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.login {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0056b3;
+  border-bottom: 1px solid #0056b3;
+  cursor: pointer;
+  width: 100px;
+  text-align: center;
+  padding-bottom: 10px;
+}
+.create-password {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0d0000;
+  cursor: pointer;
+  width: 120px;
+  text-align: center;
+}
+.create-password:hover {
+  color: #0056b3;
+}
+h1 {
+  font-size: 20px;
+  color: #0a0a0a;
+  margin: 0 0 8px;
+}
+p {
+  font-size: 14px;
+  color: #555;
+  margin: 0 0 18px;
+}
+
+label {
+  font-size: 14px;
+  color: #010101;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+input {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 12px 42px 12px 12px;
+  font-size: 14px;
+  width: 100%;
+}
+.portion {
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: space-around;
+
+  align-items: center;
+  /* gap: 125px; */
+  padding: 14px 8px;
+  /* margin-top: 40px; */
+}
+.portion input {
+  width: 300px;
+  height: 70px;
+  padding: 10px;
+}
+
+.checkbox {
+  display: flex;
+}
+#checkbox {
+  width: 17px;
+  height: 24px;
+  gap: 10px;
+}
+.main-check {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.forgot {
+  color: #0056b3;
+}
+button {
+  /* margin-top: 25px; */
+  padding: 12px;
+  font-size: 16px;
+  background-color:#0056b3;
   color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover {
+  background-color: #003d80;
 }
